@@ -1,6 +1,6 @@
 # Jordi — websites & software
 
-Landingspagina voor website- en softwareprojecten. Contact verloopt via WhatsApp. De pagina toont screenshots van Janssen Voetbalschool en Aetherfield.
+Landingspagina voor websites en software op maat. Contact verloopt via WhatsApp. Op de pagina staan screenshots van websites en interfaces.
 
 ## Lokaal starten
 
