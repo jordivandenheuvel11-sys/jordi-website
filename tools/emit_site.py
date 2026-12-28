@@ -472,7 +472,7 @@ def write_privacy() -> None:
     <meta property="og:description" content="Lees hoe deze site omgaat met WhatsApp-berichten, Google Fonts en je gegevens. Vragen over privacy stel je via WhatsApp op 06 12 42 53 90." />
     <meta property="og:url" content="{BASE}/privacy.html" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <link rel="stylesheet" href="css/styles.css?v=7" />
   </head>
   <body class="legal-page">
     <header class="legal-header">
@@ -509,7 +509,7 @@ def write_404() -> None:
     <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="{BASE}/404.html" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <link rel="stylesheet" href="css/styles.css?v=7" />
   </head>
   <body class="legal-page">
     <main class="legal">
