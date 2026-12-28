@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jordi — websites en software op maat</title>
+    <meta
+      name="description"
+      content="Jordi ontwerpt en bouwt websites en software op maat. Persoonlijk contact, websites vanaf €500 en custom software vanaf €750."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inhoud">Ga naar inhoud</a>
+
+    <div class="announce">
+      <a href="#contact">
+        <span class="announce-pill">Beschikbaar</span>
+        Nieuwe projecten voor websites en software
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Hoofdmenu">
+        <a class="logo" href="#top" aria-label="Jordi, naar boven">
+          <span class="logo-mark" aria-hidden="true"></span>
+          Jordi
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#diensten">Diensten</a>
+          <a href="#werkwijze">Werkwijze</a>
+          <a href="#prijzen">Prijzen</a>
+          <a href="#over">Over mij</a>
+          <a href="#vragen">Vragen</a>
+        </div>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="#prijzen">Prijzen</a>
+          <a
+            class="btn btn-dark"
+            href="#contact"
+            data-whatsapp
+            data-message="Hoi Jordi, ik wil graag een website of software laten maken."
+            >Contact</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="inhoud">
+      <section class="hero" id="top">
+        <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+          <div class="hero-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="54" height="54">
+              <circle cx="32" cy="18" r="8" fill="#fff"/>
+              <circle cx="18" cy="38" r="8" fill="#fff"/>
+              <circle cx="46" cy="38" r="8" fill="#fff"/>
+              <circle cx="32" cy="46" r="8" fill="#e5e7eb"/>
+            </svg>
+          </div>
+          <h1>Websites en software.<br />Persoonlijk gebouwd.</h1>
+          <p>
+            Ik ontwerp en bouw websites en software op maat.<br />
+            Eén vast aanspreekpunt, van eerste gesprek tot livegang.
+          </p>
+          <div class="hero-ctas">
+            <a
+              class="btn btn-light"
+              href="#contact"
+              data-whatsapp
+              data-message="Hoi Jordi, ik wil graag een website of software laten maken."
+              >Start een project</a
+            >
+            <a class="btn btn-dim" href="#prijzen">Bekijk prijzen</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-row" aria-label="Waarom samenwerken">
+        <div><strong>Persoonlijk</strong><span>Je werkt rechtstreeks met mij</span></div>
+        <div><strong>Op maat</strong><span>Website of software naar jouw wensen</span></div>
+        <div><strong>Snel</strong><span>Korte lijnen en een heldere reactie</span></div>
+        <div><strong>Vanaf €500</strong><span>Website of custom software</span></div>
+        <div><strong>Nazorg</strong><span>Aanpassen blijft mogelijk</span></div>
+      </section>
+
+      <section class="statement">
+        <p>
+          Ik bouw websites en software voor ondernemers die
+          <em>direct contact</em> willen met de maker.
+          Jij hebt één vast aanspreekpunt: mij.
+        </p>
+        <div class="stats">
+          <article>
+            <strong>€500</strong>
+            <span>Vanafprijs voor een website</span>
+          </article>
+          <article>
+            <strong>€750</strong>
+            <span>Vanafprijs voor custom software</span>
+          </article>
+          <article>
+            <strong>1:1</strong>
+            <span>Persoonlijke samenwerking</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="split" id="diensten">
+        <div class="split-copy">
+          <h2>Alles wat je nodig hebt, van eerste idee tot livegang.</h2>
+          <p>Kies een website, een softwareprogramma, of allebei. Daarna blijf ik beschikbaar voor aanpassingen.</p>
+          <div class="feature-tabs" role="tablist" aria-label="Diensten">
+            <button class="feature-tab is-active" role="tab" aria-selected="true" data-tab="website">
+              <span class="tab-icon">▣</span>
+              <strong>Websites</strong>
+              <span>Een complete site, helder, snel en klaar om vertrouwen te wekken.</span>
+            </button>
+            <button class="feature-tab" role="tab" aria-selected="false" data-tab="software">
+              <span class="tab-icon">⌘</span>
+              <strong>Software</strong>
+              <span>Custom programma’s die passen bij hoe jij werkt.</span>
+            </button>
+            <button class="feature-tab" role="tab" aria-selected="false" data-tab="support">
+              <span class="tab-icon">◉</span>
+              <strong>Doorontwikkeling</strong>
+              <span>Na livegang kun je wijzigingen eenvoudig laten oppakken.</span>
+            </button>
+          </div>
+        </div>
+        <div class="split-visual" id="dienst-visual">
+          <div class="visual-card" data-panel="website">
+            <div class="mini-browser">
+              <div class="mini-bar"><i></i><i></i><i></i></div>
+              <div class="mini-hero"></div>
+              <div class="mini-lines"><b></b><b></b><b></b></div>
+            </div>
+            <p>Landingspagina’s, bedrijfsites en websites die professioneel overkomen.</p>
+          </div>
+          <div class="visual-card is-hidden" data-panel="software">
+            <div class="mini-app">
+              <div class="mini-app-side"></div>
+              <div class="mini-app-main">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <p>Tools, dashboards en programma’s op maat van jouw werk.</p>
+          </div>
+          <div class="visual-card is-hidden" data-panel="support">
+            <div class="brief-card">
+              <strong>Na livegang</strong>
+              <span>Wijzigingen en uitbreidingen</span>
+              <ul>
+                <li>Tekst of pagina aanpassen</li>
+                <li>Nieuwe functie toevoegen</li>
+                <li>Doorontwikkelen wanneer nodig</li>
+              </ul>
+            </div>
+            <p>Ook na oplevering blijf je bij mij terecht voor aanpassingen.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps" id="werkwijze">
+        <h2>Van eerste contact naar een werkende website of tool.</h2>
+        <div class="step-grid">
+          <article>
+            <div class="step-card">
+              <div class="brief-card">
+                <strong>Eerste gesprek</strong>
+                <span>Kort en gericht</span>
+                <ul>
+                  <li>Wat je nodig hebt</li>
+                  <li>Voor wie het bedoeld is</li>
+                  <li>Welke planning past</li>
+                </ul>
+              </div>
+            </div>
+            <div class="step-meta">
+              <h3>Neem contact op</h3>
+              <span>01</span>
+            </div>
+            <p>Vertel kort wat je zoekt. Daarna plannen we de volgende stap.</p>
+          </article>
+          <article>
+            <div class="step-card">
+              <ul class="plan-list">
+                <li>Doel en doelgroep <i></i></li>
+                <li>Pagina’s of functies <i class="on"></i></li>
+                <li>Planning en prijs <i class="on"></i></li>
+              </ul>
+            </div>
+            <div class="step-meta">
+              <h3>We stemmen het af</h3>
+              <span>02</span>
+            </div>
+            <p>Ik denk mee, stel vragen en maak duidelijk wat je krijgt.</p>
+          </article>
+          <article>
+            <div class="step-card">
+              <div class="progress-card">
+                <strong>Livegang</strong>
+                <span>Deze week</span>
+                <div class="bars"><b style="height:42%"></b><b style="height:68%"></b><b style="height:54%"></b><b style="height:88%"></b></div>
+              </div>
+            </div>
+            <div class="step-meta">
+              <h3>Ik bouw en lever op</h3>
+              <span>03</span>
+            </div>
+            <p>Tijdens het project houd ik je op de hoogte. Na livegang blijf ik bereikbaar.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="channels">
+        <h2>Samenwerken met<br />korte lijnen.</h2>
+        <p>Je hebt rechtstreeks contact met mij. Vragen en aanpassingen blijven overzichtelijk.</p>
+        <div class="channel-pills">
+          <span>Persoonlijk</span>
+          <span>Snel antwoord</span>
+          <span>Website</span>
+          <span>Software</span>
+          <span>Aanpassen</span>
+          <span>Meedenken</span>
+          <span>Livegang</span>
+          <span>Nazorg</span>
+        </div>
+      </section>
+
+      <section class="dark-panel">
+        <div class="dark-panel-inner">
+          <h2>Gemaakt voor mensen die<br />snel willen schakelen.</h2>
+          <p>Geen bureau met accountmanagers. Je werkt rechtstreeks met de maker.</p>
+          <div class="dark-grid">
+            <article>
+              <div class="dark-icon">◌</div>
+              <h3>Persoonlijk contact</h3>
+              <p>Je hebt altijd met mij te maken, van eerste gesprek tot oplevering.</p>
+            </article>
+            <article>
+              <div class="dark-icon">⚡</div>
+              <h3>Snelle communicatie</h3>
+              <p>Ik reageer snel, zodat jouw project niet stilvalt.</p>
+            </article>
+            <article>
+              <div class="dark-icon">↻</div>
+              <h3>Ruimte om bij te sturen</h3>
+              <p>Moet er iets aangepast worden? Dan pak ik het persoonlijk op.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="over">
+        <div>
+          <h2>Hoi, ik ben Jordi.</h2>
+          <p>
+            Ik maak websites en software, en ik houd van korte lijnen. Als je iets nodig hebt,
+            wil je iemand die oppakt, meedenkt en duidelijk terugkoppelt.
+          </p>
+          <p>
+            Je kunt me bereiken voor een nieuwe website, een custom programma of een
+            aanpassing later. Contact verloopt via WhatsApp, persoonlijk en zonder omwegen.
+          </p>
+          <a
+            class="btn btn-dark"
+            href="#contact"
+            data-whatsapp
+            data-message="Hoi Jordi, ik wil graag kennismaken en even sparren over een project."
+            >Neem contact op</a
+          >
+        </div>
+        <aside class="about-card">
+          <div class="about-avatar" aria-hidden="true">J</div>
+          <strong>Jordi van den Heuvel</strong>
+          <span>Websites & software development</span>
+          <ul>
+            <li>Website vanaf €500</li>
+            <li>Custom software vanaf €750</li>
+            <li>Contact via WhatsApp</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="pricing" id="prijzen">
+        <h2>Duidelijke startprijzen.<br />Daarna stemmen we af.</h2>
+        <p class="pricing-lead">Elk project is anders. Dit is waar we beginnen. De precieze prijs stemmen we samen af.</p>
+        <div class="price-grid">
+          <article class="price-card">
+            <header>
+              <h3>Website</h3>
+              <p>Voor ondernemers die online professioneel willen staan.</p>
+            </header>
+            <div class="price"><strong>€500</strong><span>vanaf</span></div>
+            <a
+              class="btn btn-soft"
+              href="#contact"
+              data-whatsapp
+              data-message="Hoi Jordi, ik wil graag een website laten maken. Kunnen we de mogelijkheden bespreken?"
+              >Vraag een website aan</a
+            >
+            <ul>
+              <li>Complete website op maat</li>
+              <li>Modern, snel en mobielvriendelijk</li>
+              <li>Persoonlijk contact tijdens het traject</li>
+              <li>Aanpassen blijft later mogelijk</li>
+            </ul>
+          </article>
+          <article class="price-card is-featured">
+            <div class="price-glow" aria-hidden="true"></div>
+            <header>
+              <h3>Software <span class="popular">Maatwerk</span></h3>
+              <p>Voor een programma dat precies doet wat jij nodig hebt.</p>
+            </header>
+            <div class="price"><strong>€750</strong><span>vanaf</span></div>
+            <a
+              class="btn btn-light"
+              href="#contact"
+              data-whatsapp
+              data-message="Hoi Jordi, ik wil graag een custom softwareprogramma laten maken."
+              >Vraag software aan</a
+            >
+            <ul>
+              <li>Custom software op maat</li>
+              <li>Afgestemd op jouw werkwijze</li>
+              <li>Direct contact met mij</li>
+              <li>Doorontwikkelen wanneer nodig</li>
+            </ul>
+          </article>
+          <article class="price-card">
+            <header>
+              <h3>Samen</h3>
+              <p>Website plus software, als je beide nodig hebt.</p>
+            </header>
+            <div class="price"><strong>Op maat</strong><span>in overleg</span></div>
+            <a
+              class="btn btn-soft"
+              href="#contact"
+              data-whatsapp
+              data-message="Hoi Jordi, ik zoek zowel een website als software. Kunnen we de mogelijkheden bespreken?"
+              >Vraag een combinatie aan</a
+            >
+            <ul>
+              <li>Eén aanspreekpunt</li>
+              <li>Website en software in samenhang</li>
+              <li>Korte lijnen tijdens het hele traject</li>
+              <li>Blijven aanpassen wanneer nodig</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq" id="vragen">
+        <div class="faq-intro">
+          <h2>Veelgestelde vragen</h2>
+          <p>Staat je vraag er niet tussen? Neem gerust contact op.</p>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Hoe neem ik contact op?</summary>
+            <p>Via WhatsApp. Voor een nieuw project, een vraag of een aanpassing stuur je me een bericht. Ik reageer persoonlijk.</p>
+          </details>
+          <details>
+            <summary>Werk je ook met e-mail?</summary>
+            <p>Het vaste contactkanaal is WhatsApp, zodat we snel kunnen schakelen. Als e-mail beter past, kunnen we dat afstemmen.</p>
+          </details>
+          <details>
+            <summary>Wat kost een website?</summary>
+            <p>Een website begint bij €500. Wat het precies wordt, hangt af van de pagina’s, inhoud en wensen. Dat stemmen we samen af.</p>
+          </details>
+          <details>
+            <summary>Wat kost custom software?</summary>
+            <p>Een custom softwareprogramma begint bij €750. Grotere of complexere tools bespreken we eerst, daarna krijg je een heldere prijs.</p>
+          </details>
+          <details>
+            <summary>Kan ik later nog dingen laten aanpassen?</summary>
+            <p>Ja. Als de site of software live staat, kun je me blijven bereiken als er iets moet veranderen.</p>
+          </details>
+          <details>
+            <summary>Hoe snel reageer je?</summary>
+            <p>Snel. Ik werk met korte lijnen, zodat je niet dagen op antwoord hoeft te wachten.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <canvas class="cta-canvas" id="cta-canvas" aria-hidden="true"></canvas>
+        <div class="cta-inner">
+          <h2>Klaar om te<br />starten?</h2>
+          <p>Vertel kort wat je nodig hebt. Ik reageer persoonlijk en denk graag mee.</p>
+          <a
+            class="btn btn-light"
+            href="#contact"
+            data-whatsapp
+            data-message="Hoi Jordi, ik wil graag een website of software laten maken."
+            >Neem contact op</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div>
+          <a class="logo logo-light" href="#top">
+            <span class="logo-mark" aria-hidden="true"></span>
+            Jordi
+          </a>
+          <p>Websites en software op maat, met persoonlijk contact en korte lijnen.</p>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <span>Aanbod</span>
+            <a href="#diensten">Websites</a>
+            <a href="#diensten">Software</a>
+            <a href="#prijzen">Prijzen</a>
+          </div>
+          <div>
+            <span>Jordi</span>
+            <a href="#over">Over mij</a>
+            <a href="#werkwijze">Werkwijze</a>
+            <a href="#vragen">Vragen</a>
+          </div>
+          <div>
+            <span>Contact</span>
+            <a href="#contact" data-whatsapp data-message="Hoi Jordi, ik heb een vraag.">WhatsApp</a>
+            <a href="privacy.html">Privacy</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">Jordi</div>
+      <div class="footer-bottom">
+        <span>© 2026 Jordi van den Heuvel</span>
+        <span>Websites vanaf €500 · Software vanaf €750</span>
+      </div>
+    </footer>
+
+    <a
+      class="wa-float"
+      href="#contact"
+      data-whatsapp
+      data-message="Hoi Jordi, ik wil graag een website of software laten maken."
+      aria-label="Neem contact op via WhatsApp"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M16.01 3C9.39 3 4 8.3 4 14.82c0 2.08.55 4.1 1.6 5.89L4 29l8.5-1.55a12.2 12.2 0 0 0 3.5.5c6.63 0 12.01-5.3 12.01-11.82C28.01 8.3 22.64 3 16.01 3zm6.98 16.73c-.3.83-1.73 1.53-2.4 1.63-.61.09-1.39.13-2.24-.14-.52-.16-1.18-.38-2.03-.75-3.57-1.54-5.9-5.13-6.08-5.37-.18-.24-1.45-1.93-1.45-3.68 0-1.75.92-2.61 1.24-2.97.32-.36.7-.45.93-.45h.67c.21 0 .5-.08.78.6.3.72 1.01 2.48 1.1 2.66.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.38.47-.54.63-.18.18-.37.37-.16.73.21.36.93 1.53 2 2.48 1.37 1.22 2.53 1.6 2.89 1.78.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.81-.18.33.12 2.1.99 2.46 1.17.36.18.6.27.69.42.09.15.09.87-.21 1.7z"
+        />
+      </svg>
+      <span>Contact</span>
+    </a>
+    <noscript>
+      <p style="padding:16px;text-align:center">Zet JavaScript aan om WhatsApp direct te openen.</p>
+    </noscript>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
