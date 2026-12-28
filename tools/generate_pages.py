@@ -79,13 +79,6 @@ def homepage() -> None:
         </a>
       </section>
 
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>Venlo</span><span>Venray</span><span>Horst aan de Maas</span><span>Peel en Maas</span><span>Beesel</span><span>Bergen</span><span>Gennep</span><span>Mook en Middelaar</span>
-          <span>Venlo</span><span>Venray</span><span>Horst aan de Maas</span><span>Peel en Maas</span><span>Beesel</span><span>Bergen</span><span>Gennep</span><span>Mook en Middelaar</span>
-        </div>
-      </div>
-
       <section class="section" id="aanpak">
         <div class="section-head">
           <h2>Aanpak</h2>
