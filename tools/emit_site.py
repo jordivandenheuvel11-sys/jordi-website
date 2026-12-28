@@ -174,6 +174,7 @@ def emit_inner(spec: dict) -> None:
         og_type=spec.get("og_type", "website"),
         meta_line=spec.get("meta_line", ""),
         image=spec.get("image"),
+        wide=spec.get("wide", False),
     )
 
 
@@ -322,6 +323,7 @@ def build_specs() -> list[dict]:
         lead="Twee ontwerpen, met het bord en een link naar de live site.",
         body=page_bodies.WERK + EXTRA["WERK"],
         crumbs=[("werk/", "Werk")],
+        wide=True,
         schema=[webpage(BASE + "/werk/", "Werk", "Ontwerpen van websites.")],
     )
     page(
@@ -472,7 +474,10 @@ def write_privacy() -> None:
     <meta property="og:description" content="Lees hoe deze site omgaat met WhatsApp-berichten, Google Fonts en je gegevens. Vragen over privacy stel je via WhatsApp op 06 12 42 53 90." />
     <meta property="og:url" content="{BASE}/privacy.html" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=8" />
   </head>
   <body class="legal-page">
     <header class="legal-header">
@@ -509,7 +514,10 @@ def write_404() -> None:
     <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="{BASE}/404.html" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="css/styles.css?v=7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=8" />
   </head>
   <body class="legal-page">
     <main class="legal">
