@@ -159,41 +159,63 @@ VRAGEN = """
 """
 
 WERK = """
-        <p>Op deze pagina staan twee ontwerpen die ik op de site laat zien. Het zijn geen stockfoto’s van een andere maker. Het zijn de ontwerpborden van de sites zelf. Bij elke case staat wat er op het bord te zien is, en een link naar de live site.</p>
+        <p>Op deze pagina staan twee websites die live staan. Bij elke case zie je de landingpagina: het eerste scherm dat een bezoeker krijgt, op desktop en op een telefoon. Het zijn geen stockfoto’s van een andere maker. Daarna kun je de case openen of de live site.</p>
         <h2>Janssen Voetbalschool</h2>
-        <img src="../assets/work/janssen-board.png?v=5" alt="Ontwerpbord van de website Janssen Voetbalschool" width="642" height="564" />
-        <p>Het bord van Janssen Voetbalschool toont een lange pagina en een paar smallere schermen. De kop is donker, met een foto van een speler. Daaronder staan blokken met trainingen, foto’s van het veld en rode accenten. Onderaan staat de naam Janssen in grote letters. De case staat op {janssen}. De live site staat op janssenvoetbalschool.nl.</p>
+        <div class="shot-pair">
+          <img src="../assets/work/janssen-landing.jpg?v=1" alt="Landingpagina van Janssen Voetbalschool op desktop" width="1440" height="900" />
+          <img class="shot-mobile" src="../assets/work/janssen-landing-mobile.jpg?v=1" alt="Landingpagina van Janssen Voetbalschool op een telefoon" width="390" height="844" />
+        </div>
+        <p class="caption">Landingpagina van Janssen Voetbalschool, op desktop en op een telefoon.</p>
+        <p>De landingpagina is donker. Bovenaan staan het menu en de knop Proefles aanvragen. De kop luidt Individuele voetbaltraining in Velden. Rechts staat een speler, met rood licht. Op de telefoon blijft dezelfde kop staan, met de knop voor de proefles onder de tekst. De case staat op {janssen}. De live site staat op janssenvoetbalschool.nl.</p>
         <h2>Aetherfield</h2>
-        <img src="../assets/work/aetherfield-board.png?v=5" alt="Ontwerpbord van de website Aetherfield" width="1106" height="592" />
-        <p>Het bord van Aetherfield toont een stijlgids en meerdere pagina’s naast elkaar. De vorm is licht. Er is veel beeld van landschap en lucht, met gele vlakken waarin de naam Aetherfield staat. De case staat op {aether}. De live site staat op aetherfield12.netlify.app.</p>
+        <div class="shot-pair">
+          <img src="../assets/work/aether-landing.jpg?v=1" alt="Landingpagina van Aetherfield op desktop" width="1440" height="900" />
+          <img class="shot-mobile" src="../assets/work/aether-landing-mobile.jpg?v=1" alt="Landingpagina van Aetherfield op een telefoon" width="390" height="844" />
+        </div>
+        <p class="caption">Landingpagina van Aetherfield, op desktop en op een telefoon.</p>
+        <p>De landingpagina is lichtblauw. Bovenaan staat de naam Aetherfield, met het menu ernaast. De kop luidt Sustainability insights, built for business. Daaronder staan twee knoppen en een voorbeeld van het dashboard. Op de telefoon staan de knoppen onder elkaar. De case staat op {aether}. De live site staat op aetherfield12.netlify.app.</p>
         <h2>Wat deze voorbeelden wel en niet zeggen</h2>
-        <p>De borden laten zien hoe een site is opgebouwd: kop, onderdelen, beeld en herhaling van de naam. Ze zijn geen resultaatcijfers en geen reviews. Jouw project krijgt een eigen indeling, afgestemd op wat jij moet uitleggen of laten doen.</p>
+        <p>De landingpagina’s laten zien hoe een bezoeker de site binnenkomt: kop, beeld, menu en de eerste knop. Ze zijn geen resultaatcijfers en geen reviews. De cijfers op het dashboard van Aetherfield horen bij dat voorbeeld, niet bij een resultaat dat ik voor een klant claim. Jouw project krijgt een eigen indeling, afgestemd op wat jij moet uitleggen of laten doen.</p>
         <p>Wil je een website in deze orde van aandacht, lees dan {website}. Gaat het om een tool in plaats van een site, lees dan {software}. De prijzen staan op {prijzen}.</p>
 """
 
 JANSSEN = """
-        <p>Janssen Voetbalschool is een van de twee ontwerpen op deze site. Het ontwerpbord laat een website zien die om training en voetbal heen is gebouwd. De live site staat op <a href="https://www.janssenvoetbalschool.nl/" target="_blank" rel="noopener noreferrer">janssenvoetbalschool.nl</a>.</p>
+        <p>Janssen Voetbalschool is een van de twee ontwerpen op deze site. De landingpagina is het eerste scherm van de live site. Die staat op <a href="https://www.janssenvoetbalschool.nl/" target="_blank" rel="noopener noreferrer">janssenvoetbalschool.nl</a>.</p>
+        <div class="shot-pair">
+          <img src="../../assets/work/janssen-landing.jpg?v=1" alt="Landingpagina van Janssen Voetbalschool op desktop" width="1440" height="900" />
+          <img class="shot-mobile" src="../../assets/work/janssen-landing-mobile.jpg?v=1" alt="Landingpagina van Janssen Voetbalschool op een telefoon" width="390" height="844" />
+        </div>
+        <p class="caption">Landingpagina van Janssen Voetbalschool, op desktop en op een telefoon.</p>
+        <h2>Wat er op de landingpagina te zien is</h2>
+        <p>De pagina is donker. Bovenaan staan het logo, het menu en de knop Proefles aanvragen. De grote kop is Individuele voetbaltraining in Velden. Daaronder staat dat het extra training is naast de club, in kleine groepjes, voor jeugd uit Limburg. Rechts staat een speler, met rood licht op de achtergrond.</p>
+        <p>Op een telefoon blijft dezelfde kop staan. Het menu wordt een knop, en de knop voor de proefles staat onder de tekst. Zo ziet een ouder of speler meteen waar de site over gaat en wat de volgende stap is. De site gebruikt veel foto’s van het veld en van spelers. Dat past bij een voetbalschool: bezoekers willen zien hoe de training eruitziet, niet alleen een lijst met tijden.</p>
+        <h2>Het ontwerp achter de pagina</h2>
         <img src="../../assets/work/janssen-board.png?v=5" alt="Ontwerpbord met pagina’s van de website Janssen Voetbalschool" width="642" height="564" />
         <p class="caption">Ontwerpbord van Janssen Voetbalschool, met de lange pagina en smallere schermen ernaast.</p>
-        <h2>Wat er op het bord te zien is</h2>
-        <p>Links staat een lange pagina. Bovenaan is de kop donker, met rood licht en een speler in beeld. Daaronder volgen lichte blokken met foto’s van trainingen, korte teksten en knoppen. Verder naar beneden worden de blokken donkerder, tot een zwarte voet. Rechts staan smallere schermen van dezelfde site, plus een rood vlak met de naam JANSSEN.</p>
-        <p>De site gebruikt veel foto’s van het veld en van spelers. Dat past bij een voetbalschool: bezoekers willen zien hoe de training eruitziet, niet alleen een lijst met tijden. De rode kleur komt terug in knoppen en in de naam onderaan.</p>
+        <p>Het bord laat de rest van de site zien. Onder de donkere kop volgen lichte blokken met foto’s van trainingen, korte teksten en knoppen. Verder naar beneden worden de blokken donkerder, tot een zwarte voet. De rode kleur komt terug in knoppen en in de naam onderaan.</p>
         <h2>Wat dit voorbeeld laat zien</h2>
-        <p>Een site voor een school of club heeft een duidelijke kop nodig, herkenbare foto’s en blokken die op een telefoon onder elkaar kunnen staan. Het bord laat die opbouw zien. Het zegt niets over aantallen leden, omzet of zoekposities. Die cijfers staan hier niet, omdat ik ze niet als resultaat van deze pagina presenteer.</p>
+        <p>Een site voor een school of club heeft een duidelijke kop nodig, herkenbare foto’s en blokken die op een telefoon onder elkaar kunnen staan. De landingpagina laat die eerste indruk zien. De pagina zegt niets over aantallen leden, omzet of zoekposities. Die cijfers staan hier niet, omdat ik ze niet als resultaat van deze pagina presenteer.</p>
         <h2>Als je zelf zo’n site wilt</h2>
         <p>Een vergelijkbare vraag begint bij wat bezoekers moeten vinden: het aanbod, voor wie het is, en hoe ze zich aanmelden of contact opnemen. Dat is het werk van een {website}. De vanafprijs staat op {prijzen}. Het andere voorbeeld is {aether}. Allebei de ontwerpen staan op {werk}.</p>
         <p>Wil je dat ik meekijk naar jouw site, stuur dan een bericht met wat de site moet uitleggen. De stappen staan op {werkwijze}.</p>
 """
 
 AETHER = """
-        <p>Aetherfield is het tweede ontwerp op deze site. Het ontwerpbord laat een lichte website zien, met een stijlgids en meerdere pagina’s. De live site staat op <a href="https://aetherfield12.netlify.app/" target="_blank" rel="noopener noreferrer">aetherfield12.netlify.app</a>.</p>
+        <p>Aetherfield is het tweede ontwerp op deze site. De landingpagina is het eerste scherm van de live site. Die staat op <a href="https://aetherfield12.netlify.app/" target="_blank" rel="noopener noreferrer">aetherfield12.netlify.app</a>.</p>
+        <div class="shot-pair">
+          <img src="../../assets/work/aether-landing.jpg?v=1" alt="Landingpagina van Aetherfield op desktop" width="1440" height="900" />
+          <img class="shot-mobile" src="../../assets/work/aether-landing-mobile.jpg?v=1" alt="Landingpagina van Aetherfield op een telefoon" width="390" height="844" />
+        </div>
+        <p class="caption">Landingpagina van Aetherfield, op desktop en op een telefoon.</p>
+        <h2>Wat er op de landingpagina te zien is</h2>
+        <p>De pagina is lichtblauw. Bovenaan staat de naam Aetherfield, met het menu ernaast. De grote kop is Sustainability insights, built for business. Daaronder staat een korte zin over impact, uitstoot en voortgang, en twee knoppen: Request a demo en Explore the platform.</p>
+        <p>Onder de kop staat een voorbeeld van het dashboard, met een begroeting en een grafiek. Op een telefoon staan de knoppen onder elkaar, en het dashboard blijft in beeld. De cijfers op dat scherm horen bij het voorbeeld. Ik presenteer ze niet als resultaat van een klant.</p>
+        <h2>Het ontwerp achter de pagina</h2>
         <img src="../../assets/work/aetherfield-board.png?v=5" alt="Ontwerpbord met stijlgids en pagina’s van de website Aetherfield" width="1106" height="592" />
         <p class="caption">Ontwerpbord van Aetherfield, met links de stijlgids en daarnaast de pagina’s.</p>
-        <h2>Wat er op het bord te zien is</h2>
-        <p>Helemaal links staat een lange strook met kleuren, letters en losse onderdelen. Dat is de stijlgids: hoe de site eruitziet voordat de pagina’s gevuld zijn. Daarnaast staan schermen met een lichte achtergrond, blauwe luchten, groene velden en gele vlakken. Op die gele vlakken staat de naam Aetherfield.</p>
-        <p>De pagina’s wisselen beeld en tekst af. Sommige schermen zijn overzichten met foto’s in een raster. Andere zijn rustiger, met meer witruimte en een kortere tekst. De naam blijft op meerdere plekken terugkomen, zodat de site herkenbaar blijft als je doorscrollt.</p>
+        <p>Het bord laat de rest van het ontwerp zien. Helemaal links staat een lange strook met kleuren, letters en losse onderdelen. Dat is de stijlgids. Daarnaast staan schermen met een lichte achtergrond, blauwe luchten, groene velden en gele vlakken. Op die gele vlakken staat de naam Aetherfield. De naam blijft op meerdere plekken terugkomen, zodat de site herkenbaar blijft als je doorscrollt.</p>
         <h2>Wat dit voorbeeld laat zien</h2>
-        <p>Een site met veel beeld heeft een vaste stijl nodig, anders valt elke pagina uit elkaar. De stijlgids op het bord laat zien dat kleur, letter en beeld bij elkaar horen. Ook hier staan geen bezoekersaantallen of andere resultaatcijfers. Het bord is het bewijs van het ontwerp, niet van een campagne.</p>
+        <p>Een site met veel beeld heeft een vaste stijl nodig, anders valt elke pagina uit elkaar. De landingpagina laat die stijl meteen zien: kleur, letter en beeld horen bij elkaar. Ook hier staan geen bezoekersaantallen of andere resultaatcijfers die ik als uitkomst presenteer. De landingpagina is het bewijs van het ontwerp, niet van een campagne.</p>
         <h2>Als je zelf zo’n site wilt</h2>
         <p>Een site met deze rust vraagt om een keuze in beeld, tekst en volgorde. Dat hoort bij een {website}. De vanafprijs staat op {prijzen}. Het andere voorbeeld is {janssen}. Beide cases staan op {werk}.</p>
         <p>Wil je een site die bij jouw onderwerp past, stuur dan een bericht. In {werkwijze} staat hoe dat gesprek loopt.</p>

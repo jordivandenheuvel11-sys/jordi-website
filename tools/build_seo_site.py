@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://jordivdheuvel.me"
 TODAY = "2026-12-28"
-CSS = "css/styles.css?v=8"
+CSS = "css/styles.css?v=9"
 
 BRAND_SVG = """<svg viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
           <path d="M5.5 18.5a8.5 8.5 0 0 1 17 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
