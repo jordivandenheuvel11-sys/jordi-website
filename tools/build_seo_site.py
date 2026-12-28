@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://jordivdheuvel.me"
 TODAY = "2026-12-28"
-CSS = "css/styles.css?v=7"
+CSS = "css/styles.css?v=8"
 
 BRAND_SVG = """<svg viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
           <path d="M5.5 18.5a8.5 8.5 0 0 1 17 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
@@ -233,7 +233,7 @@ def head(page: dict) -> str:
     <link rel="icon" href="{pre}assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       .brand svg {{ width: 22px; height: 22px; }}
       .banner-short {{ display: none; }}

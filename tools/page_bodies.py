@@ -161,8 +161,10 @@ VRAGEN = """
 WERK = """
         <p>Op deze pagina staan twee ontwerpen die ik op de site laat zien. Het zijn geen stockfoto’s van een andere maker. Het zijn de ontwerpborden van de sites zelf. Bij elke case staat wat er op het bord te zien is, en een link naar de live site.</p>
         <h2>Janssen Voetbalschool</h2>
+        <img src="../assets/work/janssen-board.png?v=5" alt="Ontwerpbord van de website Janssen Voetbalschool" width="642" height="564" />
         <p>Het bord van Janssen Voetbalschool toont een lange pagina en een paar smallere schermen. De kop is donker, met een foto van een speler. Daaronder staan blokken met trainingen, foto’s van het veld en rode accenten. Onderaan staat de naam Janssen in grote letters. De case staat op {janssen}. De live site staat op janssenvoetbalschool.nl.</p>
         <h2>Aetherfield</h2>
+        <img src="../assets/work/aetherfield-board.png?v=5" alt="Ontwerpbord van de website Aetherfield" width="1106" height="592" />
         <p>Het bord van Aetherfield toont een stijlgids en meerdere pagina’s naast elkaar. De vorm is licht. Er is veel beeld van landschap en lucht, met gele vlakken waarin de naam Aetherfield staat. De case staat op {aether}. De live site staat op aetherfield12.netlify.app.</p>
         <h2>Wat deze voorbeelden wel en niet zeggen</h2>
         <p>De borden laten zien hoe een site is opgebouwd: kop, onderdelen, beeld en herhaling van de naam. Ze zijn geen resultaatcijfers en geen reviews. Jouw project krijgt een eigen indeling, afgestemd op wat jij moet uitleggen of laten doen.</p>
