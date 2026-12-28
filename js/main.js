@@ -14,6 +14,10 @@
     el.setAttribute("rel", "noopener noreferrer");
   });
 
+  document.querySelectorAll("[data-whatsapp-number]").forEach(function (el) {
+    el.textContent = site.whatsappDisplay || "06 12 42 53 90";
+  });
+
   const banner = document.getElementById("banner");
   const bannerClose = document.querySelector(".banner-close");
   if (banner && bannerClose) {
@@ -47,31 +51,4 @@
     });
   }
 
-  const tabs = document.querySelectorAll(".tab");
-  const cards = document.querySelectorAll(".card");
-  tabs.forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      const filter = tab.getAttribute("data-filter");
-      tabs.forEach(function (item) {
-        const active = item === tab;
-        item.classList.toggle("is-active", active);
-        item.setAttribute("aria-selected", String(active));
-      });
-      cards.forEach(function (card) {
-        const show = filter === "all" || card.getAttribute("data-kind") === filter;
-        card.classList.toggle("is-hidden", !show);
-      });
-    });
-    tab.addEventListener("keydown", function (event) {
-      if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
-      event.preventDefault();
-      const list = Array.prototype.slice.call(tabs);
-      const index = list.indexOf(tab);
-      const next = event.key === "ArrowRight"
-        ? list[(index + 1) % list.length]
-        : list[(index - 1 + list.length) % list.length];
-      next.focus();
-      next.click();
-    });
-  });
 })();

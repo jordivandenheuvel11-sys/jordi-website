@@ -29,8 +29,11 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp index.html privacy.html _site/
+          cp index.html privacy.html 404.html robots.txt sitemap.xml llms.txt _site/
           cp -R css js assets _site/
+          for dir in diensten website-laten-maken custom-software prijzen werkwijze over contact vragen werk blog noord-limburg website-maken-venlo website-maken-venray website-maken-horst-aan-de-maas website-maken-peel-en-maas website-maken-beesel website-maken-bergen website-maken-gennep website-maken-mook-en-middelaar; do
+            cp -R "$dir" _site/
+          done
           touch _site/.nojekyll
 
       - name: Configure Pages

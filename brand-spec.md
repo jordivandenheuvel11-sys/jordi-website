@@ -11,8 +11,8 @@ Freelance site for websites and custom software. Visual system follows uiarc.dev
 ## Assets
 
 - Logo mark: `assets/favicon.svg`
-- Janssen Voetbalschool: `assets/work/janssen-desktop.jpg`, `assets/work/janssen-mobile.jpg`, `assets/work/janssen-mid.jpg` — live at https://www.janssenvoetbalschool.nl/
-- Aetherfield: `assets/work/aether-desktop.jpg`, `assets/work/aether-dashboard.jpg` — live at https://aetherfield12.netlify.app/
+- Janssen Voetbalschool design board — `assets/work/janssen-board.png` — live at https://www.janssenvoetbalschool.nl/
+- Aetherfield design board — `assets/work/aetherfield-board.png` — live at https://aetherfield12.netlify.app/
 
 ## Tokens
 
