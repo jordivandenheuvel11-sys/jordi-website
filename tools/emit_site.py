@@ -64,12 +64,12 @@ EXTRA = {
 """,
     "JANSSEN": """
         <h2>Wat dit betekent voor een site in Noord-Limburg</h2>
-        <p>Een club, een school of een vereniging in Venlo, Venray of een andere gemeente heeft vaak dezelfde vraag als dit voorbeeld: bezoekers moeten snel zien wat er gebeurt, waar het is, en hoe ze contact opnemen. De indeling volgt dat aanbod. Dit bord is geen bewijs van een project in een bepaalde gemeente. Het is een ontwerpvoorbeeld.</p>
+        <p>Een club, een school of een vereniging in Venlo, Venray of een andere gemeente heeft vaak dezelfde vraag als dit voorbeeld: bezoekers moeten snel zien wat er gebeurt, waar het is, en hoe ze contact opnemen. De indeling volgt dat aanbod. Deze landingpagina is geen bewijs van een project in een bepaalde gemeente. Ze is een ontwerpvoorbeeld.</p>
         <p>Wil je zo’n opbouw voor je eigen organisatie, app dan 06 12 42 53 90 en zeg in welke plaats je zit. Het regio-overzicht staat op {regio}.</p>
 """,
     "AETHER": """
         <h2>Wat dit betekent voor een site in Noord-Limburg</h2>
-        <p>Een site met veel beeld vraagt om een vaste stijl, of het bedrijf nu in Venlo zit of in een kleinere kern. Dit bord laat zo’n stijl zien. Het is geen lokaal klantverhaal uit Noord-Limburg. Jouw site krijgt beeld en tekst die bij jouw aanbod horen.</p>
+        <p>Een site met veel beeld vraagt om een vaste stijl, of het bedrijf nu in Venlo zit of in een kleinere kern. Deze landingpagina laat zo’n stijl zien. Ze is geen lokaal klantverhaal uit Noord-Limburg. Jouw site krijgt beeld en tekst die bij jouw aanbod horen.</p>
         <p>Wil je een site in deze orde van rust, app dan 06 12 42 53 90. Zeg wat je doet en in welke plaats je zit. De gemeenten staan op {regio}.</p>
 """,
     "DIENSTEN": """
@@ -318,13 +318,13 @@ def build_specs() -> list[dict]:
         depth=1,
         current="werk/",
         title="Werk en ontwerpen van websites | Jordi",
-        description="Bekijk de ontwerpborden van Janssen Voetbalschool en Aetherfield. Lees wat er te zien is en open daarna de live site of de case.",
+        description="Bekijk de landingpagina’s van Janssen Voetbalschool en Aetherfield. Lees wat erop staat en open daarna de live site of de case.",
         h1="Werk",
-        lead="Twee ontwerpen, met het bord en een link naar de live site.",
+        lead="Twee sites, met de landingpagina en een link naar de live site.",
         body=page_bodies.WERK + EXTRA["WERK"],
         crumbs=[("werk/", "Werk")],
         wide=True,
-        schema=[webpage(BASE + "/werk/", "Werk", "Ontwerpen van websites.")],
+        schema=[webpage(BASE + "/werk/", "Werk", "Landingpagina’s van websites.")],
     )
     page(
         rel="werk/janssen-voetbalschool/index.html",
@@ -332,13 +332,13 @@ def build_specs() -> list[dict]:
         depth=2,
         current="werk/",
         title="Janssen Voetbalschool website | Jordi",
-        description="Bekijk het ontwerpbord van de website Janssen Voetbalschool. Lees wat erop staat en open de live site of vraag een eigen ontwerp aan.",
+        description="Bekijk de landingpagina van Janssen Voetbalschool. Lees wat erop staat en open de live site of vraag een eigen ontwerp aan.",
         h1="Janssen Voetbalschool",
-        lead="Een donkere site rond training, foto’s en de naam Janssen.",
+        lead="Een donkere landingpagina rond training, foto’s en de naam Janssen.",
         body=page_bodies.JANSSEN + EXTRA["JANSSEN"],
         crumbs=[("werk/", "Werk"), ("werk/janssen-voetbalschool/", "Janssen Voetbalschool")],
-        schema=[webpage(BASE + "/werk/janssen-voetbalschool/", "Janssen Voetbalschool", "Ontwerp van de website Janssen Voetbalschool.")],
-        image=BASE + "/assets/work/janssen-board.png",
+        schema=[webpage(BASE + "/werk/janssen-voetbalschool/", "Janssen Voetbalschool", "Landingpagina van de website Janssen Voetbalschool.")],
+        image=BASE + "/assets/work/janssen-landing.jpg",
     )
     page(
         rel="werk/aetherfield/index.html",
@@ -346,13 +346,13 @@ def build_specs() -> list[dict]:
         depth=2,
         current="werk/",
         title="Aetherfield website ontwerp | Jordi",
-        description="Bekijk het ontwerpbord van Aetherfield, met stijlgids en pagina’s. Lees wat er te zien is en open de live site of vraag een eigen ontwerp.",
+        description="Bekijk de landingpagina van Aetherfield, met de kop en het dashboard. Lees wat er te zien is en open de live site of vraag een eigen ontwerp.",
         h1="Aetherfield",
-        lead="Een lichte site met stijlgids, veel beeld en de naam Aetherfield.",
+        lead="Een lichte landingpagina met veel beeld en de naam Aetherfield.",
         body=page_bodies.AETHER + EXTRA["AETHER"],
         crumbs=[("werk/", "Werk"), ("werk/aetherfield/", "Aetherfield")],
-        schema=[webpage(BASE + "/werk/aetherfield/", "Aetherfield", "Ontwerp van de website Aetherfield.")],
-        image=BASE + "/assets/work/aetherfield-board.png",
+        schema=[webpage(BASE + "/werk/aetherfield/", "Aetherfield", "Landingpagina van de website Aetherfield.")],
+        image=BASE + "/assets/work/aether-landing.jpg",
     )
     page(
         rel="blog/index.html",
@@ -477,7 +477,7 @@ def write_privacy() -> None:
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/styles.css?v=8" />
+    <link rel="stylesheet" href="css/styles.css?v=9" />
   </head>
   <body class="legal-page">
     <header class="legal-header">
@@ -517,7 +517,7 @@ def write_404() -> None:
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/styles.css?v=8" />
+    <link rel="stylesheet" href="css/styles.css?v=9" />
   </head>
   <body class="legal-page">
     <main class="legal">
@@ -552,10 +552,10 @@ def write_discovery(paths: list[str]) -> None:
         lines.append(f"    <lastmod>{TODAY}</lastmod>")
         if path == "/":
             lines.append("    <image:image>")
-            lines.append(f"      <image:loc>{BASE}/assets/work/janssen-board.png</image:loc>")
+            lines.append(f"      <image:loc>{BASE}/assets/work/janssen-landing.jpg</image:loc>")
             lines.append("    </image:image>")
             lines.append("    <image:image>")
-            lines.append(f"      <image:loc>{BASE}/assets/work/aetherfield-board.png</image:loc>")
+            lines.append(f"      <image:loc>{BASE}/assets/work/aether-landing.jpg</image:loc>")
             lines.append("    </image:image>")
         lines.append("  </url>")
     lines.append("</urlset>")
