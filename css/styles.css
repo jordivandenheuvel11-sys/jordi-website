@@ -226,7 +226,7 @@ section[id] {
 }
 
 .hero {
-  min-height: 0;
+  min-height: min(78vh, 760px);
 }
 
 .hero-canvas,
@@ -577,17 +577,10 @@ section[id] {
   margin: 0 auto;
 }
 
-.work h2,
-.steps h2,
-.channels h2,
-.pricing h2 {
-  text-align: center;
-  max-width: 16ch;
-  margin: 0 auto 16px;
-}
-
 .work h2 {
-  max-width: 18ch;
+  margin: 0 auto 12px;
+  max-width: 16ch;
+  text-align: center;
   font-size: clamp(32px, 4vw, 48px);
   font-weight: 400;
   letter-spacing: -0.045em;
@@ -595,314 +588,57 @@ section[id] {
 }
 
 .work > p {
+  margin: 0 auto 36px;
   text-align: center;
   color: var(--muted);
-  max-width: 52ch;
-  margin: 0 auto 36px;
 }
 
-.work-grid,
-.hero-stage {
+.work-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: 1fr 1fr;
   gap: 18px;
-  align-items: end;
+  align-items: start;
 }
 
-.hero-stage {
-  width: min(100%, 920px);
-  margin-top: 48px;
-  text-align: left;
-}
-
-.hero-photo,
-.device,
-.panel-photo,
-.about-photo {
+.work-card {
   margin: 0;
+  padding: 18px;
+  background: var(--soft);
+  border-radius: var(--radius);
 }
 
-.hero-photo img,
-.panel-photo img,
-.about-photo img,
-.step-card-photo > img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.hero-photo {
-  position: relative;
-  min-height: 280px;
-  border-radius: 22px;
-  overflow: hidden;
-}
-
-.hero-photo img {
-  min-height: 280px;
-}
-
-.hero-photo figcaption,
-.device figcaption {
-  padding: 10px 4px 0;
-  color: rgba(255, 255, 255, 0.62);
-  font-size: 13px;
-}
-
-.work .device figcaption {
-  color: var(--muted);
-}
-
-.device {
-  background: #fff;
-  color: #111;
-  border-radius: 18px;
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.device-bar {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 10px 12px;
-  background: #f4f4f5;
-  color: #71717a;
-  font-size: 12px;
-}
-
-.device-bar i {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #d4d4d8;
-}
-
-.device-bar span {
-  margin-left: 6px;
-}
-
-.site-preview-top,
-.site-preview-copy,
-.site-preview-products,
-.app-preview header {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  align-items: center;
-}
-
-.site-preview-top,
-.site-preview-copy,
-.site-preview-products {
-  padding: 12px 14px;
-}
-
-.site-preview-top nav {
-  display: flex;
-  gap: 12px;
-}
-
-.site-preview-top nav,
-.site-preview-top span,
-.site-preview-copy span,
-.app-preview header span {
-  color: #71717a;
-  font-size: 12px;
-}
-
-.hero-device figcaption {
-  color: #525252;
-  padding: 0 14px 12px;
-}
-
-.site-preview img,
-.site-preview-full img {
-  width: 100%;
-  height: 120px;
-  object-fit: cover;
-}
-
-.site-preview-full img {
-  height: 180px;
-}
-
-.site-preview-copy {
-  display: block;
-}
-
-.site-preview-copy b,
-.site-preview-copy span {
-  display: block;
-}
-
-.site-preview-products {
-  border-top: 1px solid #f1f1f1;
-}
-
-.site-preview-products div {
-  display: grid;
-  gap: 2px;
-}
-
-.site-preview-products span {
-  color: #71717a;
-  font-size: 12px;
-}
-
-.app-preview {
-  display: grid;
-  grid-template-columns: 92px 1fr;
-  min-height: 280px;
-}
-
-.app-preview aside {
-  background: #111;
-  color: #fff;
-  padding: 16px 12px;
-  display: grid;
-  align-content: start;
-  gap: 10px;
-  font-size: 12px;
-}
-
-.app-preview aside span {
-  color: #a1a1aa;
-}
-
-.app-preview aside .is-active {
-  color: #fff;
-}
-
-.app-preview-main {
-  padding: 14px;
-}
-
-.app-preview header {
-  margin-bottom: 12px;
-}
-
-.app-preview header strong,
-.app-preview header span {
-  display: block;
-}
-
-.app-preview header b {
-  padding: 4px 8px;
-  border-radius: 999px;
-  background: #111;
-  color: #fff;
-  font-size: 11px;
+.work-card h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
   font-weight: 500;
+  letter-spacing: -0.03em;
 }
 
-.app-preview table {
+.work-card img {
   width: 100%;
-  border-collapse: collapse;
-  font-size: 12px;
-}
-
-.app-preview th,
-.app-preview td {
-  text-align: left;
-  padding: 8px 0;
-  border-bottom: 1px solid #f1f1f1;
-}
-
-.app-preview em {
-  font-style: normal;
-  padding: 2px 6px;
-  border-radius: 999px;
-  background: #f4f4f5;
-}
-
-.app-preview em.wait {
-  background: #fef3c7;
-}
-
-.app-preview em.done {
-  background: #dcfce7;
-}
-
-.mini-browser img {
-  width: 100%;
-  height: 148px;
-  object-fit: cover;
-  border-radius: 12px;
-}
-
-.mini-copy {
-  margin-top: 12px;
-}
-
-.mini-copy strong,
-.mini-copy span {
-  display: block;
-}
-
-.mini-copy span {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.mini-app-side {
-  display: grid;
-  align-content: start;
-  gap: 10px;
-  padding: 16px 10px;
-  color: #fff;
-  font-size: 11px;
-}
-
-.mini-app-main span {
   height: auto;
-  min-height: 36px;
-  padding: 8px 10px;
-  display: flex;
-  align-items: center;
-  font-size: 12px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  background: #fff;
 }
 
-.panel-photo {
-  border-radius: 18px;
-  overflow: hidden;
-  min-height: 180px;
+.work-card img + img {
+  margin-top: 14px;
 }
 
-.step-card-photo {
-  position: relative;
-  overflow: hidden;
-  min-height: 420px;
-  padding: 0;
-  align-items: stretch;
-}
-
-.step-card-photo > img {
-  position: absolute;
-  inset: 0;
-}
-
-.step-card-photo .brief-card,
-.step-card-photo .plan-list,
-.step-card-photo .progress-card {
-  position: relative;
-  margin: auto 18px 18px;
-  width: calc(100% - 36px);
-}
-
-.about-photo {
-  margin: -28px -28px 18px;
-}
-
-.about-photo img {
-  height: 180px;
-  border-radius: 0;
+.work-card img.work-phone {
+  display: block;
+  width: min(100%, 240px);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .steps h2,
 .channels h2,
 .pricing h2 {
-  margin-bottom: 40px;
+  text-align: center;
+  max-width: 16ch;
+  margin: 0 auto 40px;
 }
 
 .step-grid,
@@ -923,10 +659,6 @@ section[id] {
   padding: 22px;
   display: flex;
   align-items: center;
-}
-
-.step-card.step-card-photo {
-  min-height: 420px;
 }
 
 .step-meta {
@@ -1103,7 +835,6 @@ section[id] {
 
 .about-card {
   padding: 28px;
-  overflow: hidden;
 }
 
 .about-avatar {
@@ -1401,27 +1132,12 @@ section[id] {
   .faq,
   .footer-top,
   .footer-cols,
-  .work-grid,
-  .hero-stage,
-  .app-preview {
+  .work-grid {
     grid-template-columns: 1fr;
   }
 
-  .hero-stage {
-    margin-top: 32px;
-  }
-
-  .site-preview-products {
-    flex-wrap: wrap;
-  }
-
-  .app-preview aside {
-    grid-template-columns: repeat(4, auto);
-    align-items: center;
-  }
-
-  .step-card.step-card-photo {
-    min-height: 360px;
+  .work-card img.work-phone {
+    width: min(100%, 280px);
   }
 
   .hero,
