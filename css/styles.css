@@ -284,32 +284,7 @@ body.banner-hidden .site-header { top: 0; }
   line-height: 1.4;
 }
 
-.logo-strip {
-  width: min(var(--max), calc(100% - 64px));
-  margin: 56px auto 0;
-  text-align: center;
-}
-
-.logo-strip p {
-  margin: 0 0 22px;
-  color: oklch(0.55 0 0);
-  font-size: 13px;
-}
-
-.logo-row {
-  display: flex;
-  justify-content: center;
-  gap: 48px;
-  flex-wrap: wrap;
-  color: oklch(0.42 0 0);
-  font-family: Geist, Inter, sans-serif;
-  font-size: 22px;
-  letter-spacing: -0.04em;
-}
-
-.logo-row a:hover { color: var(--ink); }
-
-.section, .pricing, .faq, .final, .logo-strip { scroll-margin-top: 120px; }
+.section, .pricing, .faq, .final { scroll-margin-top: 120px; }
 
 .section, .pricing, .faq, .final {
   width: min(var(--max), calc(100% - 64px));
@@ -919,7 +894,7 @@ body.banner-hidden .site-header { top: 0; }
 
   .hero-actions { flex-direction: column; width: min(100%, 320px); }
 
-  .section, .pricing, .faq, .final, .logo-strip {
+  .section, .pricing, .faq, .final {
     width: calc(100% - 32px);
     margin-top: 72px;
   }
