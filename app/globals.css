@@ -694,17 +694,6 @@ body.banner-hidden .site-header { top: 0; }
 
 .footer-mark { display: none; }
 
-.site-footer::after {
-  content: "JORDI";
-  display: block;
-  margin: 36px 0 -0.18em;
-  color: #2a2a2a;
-  font-family: var(--font-archivo), "Archivo Black", sans-serif;
-  font-size: clamp(72px, 18vw, 220px);
-  line-height: 0.8;
-  letter-spacing: -0.07em;
-}
-
 .footer-bottom {
   position: relative;
   z-index: 1;
