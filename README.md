@@ -1,8 +1,6 @@
 # Jordi — websites & software
 
-Landingspagina voor website- en softwareprojecten. Contact verloopt via WhatsApp.
-
-De site gebruikt Bootstrap 5 en Bootstrap Icons. Die bestanden staan in `vendor/`.
+Landingspagina voor website- en softwareprojecten. Contact verloopt via WhatsApp. De pagina gebruikt foto’s en uitgewerkte voorbeelden van een website en een planningsoverzicht.
 
 ## Lokaal starten
 
