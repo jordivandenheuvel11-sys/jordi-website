@@ -15,7 +15,6 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  padding-bottom: 88px;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-inter), var(--font-inter), Inter, sans-serif;
@@ -661,7 +660,7 @@ body.banner-hidden .site-header { top: 0; }
   position: relative;
   overflow: hidden;
   margin-top: 72px;
-  padding: 48px 28px 28px;
+  padding: 48px 28px 88px;
   background: var(--ink);
   color: var(--bg);
 }
@@ -707,7 +706,7 @@ body.banner-hidden .site-header { top: 0; }
 
 .footer-bottom a { margin-left: 14px; color: #cfc8bb; }
 
-.legal-page { min-height: 100vh; }
+.legal-page { min-height: 100vh; padding-bottom: 88px; }
 
 .legal {
   width: min(720px, calc(100% - 48px));
