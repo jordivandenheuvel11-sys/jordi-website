@@ -63,7 +63,6 @@ export function SiteHeader() {
       <header className="site-header">
         <Link className="brand" href="/" aria-label="Jordi, naar de homepage">
           <BrandMark />
-          Jordi
         </Link>
 
         <nav className="pill-nav" aria-label="Hoofdmenu">
