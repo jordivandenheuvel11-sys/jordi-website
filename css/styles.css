@@ -97,6 +97,10 @@ p { text-wrap: pretty; }
 
 .banner-short { display: none; }
 
+@media (max-width: 900px) {
+  .banner-short { display: inline; }
+}
+
 .banner-tag {
   display: inline-flex;
   align-items: center;
