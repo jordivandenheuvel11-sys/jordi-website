@@ -10,6 +10,10 @@
     return "https://wa.me/?text=" + text;
   }
 
+  function openWhatsApp(message) {
+    window.open(whatsappUrl(message), "_blank", "noopener,noreferrer");
+  }
+
   document.querySelectorAll("[data-whatsapp]").forEach(function (el) {
     el.setAttribute("href", whatsappUrl(el.getAttribute("data-message")));
     el.setAttribute("target", "_blank");
@@ -31,85 +35,80 @@
     });
   }
 
-  const tabs = document.querySelectorAll(".feature-tab");
-  const panels = document.querySelectorAll("[data-panel]");
-  tabs.forEach(function (tab) {
-    tab.addEventListener("click", function () {
-      const id = tab.getAttribute("data-tab");
-      tabs.forEach(function (item) {
-        const active = item === tab;
-        item.classList.toggle("is-active", active);
-        item.setAttribute("aria-selected", String(active));
-      });
-      panels.forEach(function (panel) {
-        panel.classList.toggle("is-hidden", panel.getAttribute("data-panel") !== id);
-      });
-    });
-  });
+  const word = document.getElementById("hero-word");
+  const words = ["Ondernemers.", "Websites.", "Software.", "Verder.", "Sterker."];
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (word && !reduce) {
+    let index = 0;
+    window.setInterval(function () {
+      index = (index + 1) % words.length;
+      word.textContent = words[index];
+    }, 2200);
+  }
 
-  function startAurora(canvas) {
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let width = 0;
-    let height = 0;
-    let frame = 0;
-    let raf = 0;
+  const track = document.getElementById("solution-track");
+  const prev = document.getElementById("solution-prev");
+  const next = document.getElementById("solution-next");
+  function scrollTrack(direction) {
+    if (!track) return;
+    const slide = track.querySelector("figure");
+    const amount = slide ? slide.getBoundingClientRect().width + 18 : 280;
+    track.scrollBy({ left: direction * amount, behavior: reduce ? "auto" : "smooth" });
+  }
+  if (prev) prev.addEventListener("click", function () { scrollTrack(-1); });
+  if (next) next.addEventListener("click", function () { scrollTrack(1); });
 
-    const blobs = [
-      { x: 0.18, y: 0.28, r: 0.42, c: [88, 28, 135], s: 0.00045 },
-      { x: 0.78, y: 0.22, r: 0.38, c: [14, 165, 233], s: 0.00038 },
-      { x: 0.62, y: 0.78, r: 0.46, c: [37, 99, 235], s: 0.0005 },
-      { x: 0.35, y: 0.72, r: 0.34, c: [168, 85, 247], s: 0.00042 },
-      { x: 0.9, y: 0.7, r: 0.3, c: [45, 212, 191], s: 0.00033 },
-    ];
-
-    function resize() {
-      const rect = canvas.getBoundingClientRect();
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
-      width = Math.max(1, Math.floor(rect.width));
-      height = Math.max(1, Math.floor(rect.height));
-      canvas.width = Math.floor(width * dpr);
-      canvas.height = Math.floor(height * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-
-    function draw(time) {
-      ctx.fillStyle = "#050508";
-      ctx.fillRect(0, 0, width, height);
-      blobs.forEach(function (blob, index) {
-        const drift = reduce ? 0 : time * blob.s;
-        const x = (blob.x + Math.sin(drift + index) * 0.08) * width;
-        const y = (blob.y + Math.cos(drift * 1.2 + index) * 0.1) * height;
-        const radius = blob.r * Math.max(width, height);
-        const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
-        gradient.addColorStop(0, "rgba(" + blob.c.join(",") + ",0.85)");
-        gradient.addColorStop(0.45, "rgba(" + blob.c.join(",") + ",0.28)");
-        gradient.addColorStop(1, "rgba(" + blob.c.join(",") + ",0)");
-        ctx.fillStyle = gradient;
-        ctx.beginPath();
-        ctx.arc(x, y, radius, 0, Math.PI * 2);
-        ctx.fill();
-      });
-      ctx.fillStyle = "rgba(5,5,8,0.28)";
-      ctx.fillRect(0, 0, width, height);
-    }
-
-    function loop(time) {
-      frame = time;
-      draw(time);
-      if (!reduce) raf = requestAnimationFrame(loop);
-    }
-
-    resize();
-    draw(0);
-    if (!reduce) raf = requestAnimationFrame(loop);
-    window.addEventListener("resize", function () {
-      resize();
-      draw(frame);
+  function bindForm(formId, buildMessage) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      openWhatsApp(buildMessage(form));
     });
   }
 
-  startAurora(document.getElementById("hero-canvas"));
-  startAurora(document.getElementById("cta-canvas"));
+  bindForm("contact-form", function (form) {
+    const name = form.name.value.trim();
+    const message = form.message.value.trim();
+    const who = name ? "Hoi Jordi, ik ben " + name + ". " : "Hoi Jordi, ";
+    return who + (message || site.defaultMessage || "ik wil graag een website of software laten maken.");
+  });
+
+  bindForm("footer-form", function (form) {
+    const message = form.message.value.trim();
+    return message || site.defaultMessage || "Hoi Jordi, ik heb een vraag.";
+  });
+
+  const toTop = document.getElementById("to-top");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      toTop.classList.toggle("is-visible", window.scrollY > 500);
+    });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    });
+  }
+
+  const links = Array.prototype.slice.call(document.querySelectorAll(".nav-links a"));
+  const sections = links
+    .map(function (link) {
+      const id = link.getAttribute("href");
+      return id && id.charAt(0) === "#" ? document.querySelector(id) : null;
+    })
+    .filter(Boolean);
+
+  function updateCurrent() {
+    const fromTop = window.scrollY + 120;
+    let current = sections[0];
+    sections.forEach(function (section) {
+      if (section.offsetTop <= fromTop) current = section;
+    });
+    links.forEach(function (link) {
+      const match = current && link.getAttribute("href") === "#" + current.id;
+      link.classList.toggle("is-current", Boolean(match));
+    });
+  }
+
+  window.addEventListener("scroll", updateCurrent, { passive: true });
+  updateCurrent();
 })();

@@ -2,6 +2,11 @@
 
 Landingspagina voor website- en softwareprojecten. Contact verloopt via WhatsApp. De pagina toont screenshots van Janssen Voetbalschool en Aetherfield.
 
+## Online
+
+De site wordt gepubliceerd via GitHub Pages:
+https://jordivandenheuvel11-sys.github.io/jordi-website/
+
 ## Lokaal starten
 
 ```bash
