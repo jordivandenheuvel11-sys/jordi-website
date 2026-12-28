@@ -3,5 +3,9 @@
   "private": true,
   "scripts": {
     "start": "python3 -m http.server 4173"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "bootstrap-icons": "^1.13.1"
   }
 }
