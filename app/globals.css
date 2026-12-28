@@ -1031,7 +1031,11 @@ body.banner-hidden .site-header { top: 0; }
 }
 
 
-.brand svg { width: 22px; height: 22px; }
+.site-header .brand svg {
+  display: block;
+  width: 36px;
+  height: 36px;
+}
 .banner-short { display: none; }
 .footer-mark { display: block; width: min(1200px, 100%); height: auto; }
 @media (max-width: 900px) {
