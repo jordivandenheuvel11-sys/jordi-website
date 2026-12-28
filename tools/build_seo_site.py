@@ -148,6 +148,10 @@ def chrome_close(depth: int) -> str:
 
     <script src="{pre}js/config.js"></script>
     <script src="{pre}js/main.js"></script>
+    <script>
+      window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
 """
 
 
